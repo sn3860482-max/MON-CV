@@ -1,0 +1,80 @@
+.cv{
+    /* background-color: red; */
+    margin: 25px 120px;
+    padding: 20px 35px;
+    /* box-shadow: 6px 3px 3px black; */
+}
+.entete{
+    display: flex;
+    flex-direction: column;
+}
+.bleu{
+    background-color: rgb(26, 26, 126);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 1px;
+}
+.img img{
+    width: 200px;
+    border: 8px solid white;
+    height: 190px;
+    border-radius: 100%;
+}
+/* .txt{
+    display: flex;
+    flex-direction: column;
+    margin: 2px;
+    line-height: normal;
+} */
+.txt h1{
+    font-size: 35px;
+    color: rgb(244, 239, 239);
+}
+.txt h5{
+    font-size: 25px;
+    color: rgb(177, 177, 9);
+    margin-top: -13px;
+}
+.txt p{
+    font-size: 29px;
+    color: white;
+    margin-top: -20px;
+}
+.jaune{
+    background-color: rgb(177, 177, 9);
+    padding: 20px;
+    justify-content: center;
+}
+.jaune a{
+    text-decoration: none;
+    color:rgb(26, 26, 126) ;
+    margin: 40px;
+    font-size: 25px;
+}
+.corps{
+    margin-top: 80px;
+}
+.box{
+    margin-top: 20px;
+}
+.box h1{
+color: rgb(26, 26, 126);
+font-size: 30px;
+border-bottom: 4px solid  rgb(177, 177, 9) ;
+padding-bottom: 10px;
+}
+.box p{
+    font-size: 20px;
+}
+.boite{
+    border-left: 4px solid  rgb(26, 26, 126) ;
+    padding-left: 10px;
+    background-color: rgba(120, 120, 128, 0.235);
+}
+.boite h5{
+    color: rgb(26, 26, 126);
+    font-size: 20px;
+}
